@@ -1,4 +1,3 @@
-# Region
 The region component contains all it's connected regions and overrides.
 
 ### Overrides
